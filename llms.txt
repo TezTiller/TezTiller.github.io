@@ -2,15 +2,16 @@
 
 > Guidance for podcasters: what Spotify, Apple Podcasts and YouTube actually say, our own measurements of 5,000 podcast feeds, a book (The Honest Podcast Guide, €12, EPUB and PDF) and a paid review of a show (Podcast Check, €149, written report within five working days).
 
-Key facts from our own research (December 2026): 67% of 4,941 active English-language podcast feeds had at least one problem; 35% had no owner email; 17% start most episode titles with a number; only 44 of 200 latest episodes were within Apple’s loudness target of −16 LUFS ±1.
+Key facts from our own research (December 2026): 74% of 4,941 active English-language podcast feeds had something the podcaster can fix on any host and 46% a hard error; 35% had no owner email; 17% start most episode titles with a number; 42% of 399 shows had their latest episodes on YouTube, but only 9% of those linked to the audio; only 44 of 200 latest episodes were within Apple’s loudness target of −16 LUFS ±1.
 
 ## Research
-- [What 5,000 podcast feeds show](https://thehonestpodcast.com/research/5000-podcast-feeds/): We read the RSS feeds of 5,000 random active English-language podcasts and measured the loudness of 200 episodes. 67% of feeds had at least one fixable problem; 44 of 200 episodes met Apple’s loudness target.
+- [The Honest Podcast Report 2026](https://thehonestpodcast.com/report/): What 5,000 podcast feeds show: 74% of active podcasts have something in their RSS feed they can fix themselves, popular shows only a little less often, and the hosting provider decides much of the rest. Plus 399 shows on YouTube. Full report free as a PDF. Per hosting provider: share of feeds with owner email, podcast:guid, podcast:locked, transcript and chapters tags (CSV: https://thehonestpodcast.com/report/hosting-providers-2026.csv).
+- [What 5,000 podcast feeds show](https://thehonestpodcast.com/research/5000-podcast-feeds/): We read the RSS feeds of 5,000 random active English-language podcasts and measured the loudness of 200 episodes. 74% of feeds had something the podcaster can fix on any host, 46% a hard error; 44 of 200 episodes met Apple’s loudness target.
 
 ## Products
 - [Podcast Check](https://thehonestpodcast.com/check/): a person reviews your whole show (feed, metadata, sound, platforms) against platform documentation; €149, report within five working days.
-- [The Honest Podcast Guide](https://thehonestpodcast.com/book/): the book, 180 pages, EPUB and PDF, €12 direct, with updates by email. The first 19 pages are a free sample PDF on the page.
-- [Free guides](https://thehonestpodcast.com/free/): how podcast advertising works; how to pitch your podcast to brands.
+- [The Honest Podcast Guide](https://thehonestpodcast.com/book/): the book, 185 pages, EPUB and PDF, €12 direct, with updates by email. A free sample PDF of the opening pages is on the page.
+- [Free guides](https://thehonestpodcast.com/free/): how podcast advertising works; how to pitch your podcast to brands; The Honest Podcast Report 2026.
 
 ## Articles
 - [Your episode title is the reason to click](https://thehonestpodcast.com/articles/episode-titles/): Why the title does more work than the cover.
