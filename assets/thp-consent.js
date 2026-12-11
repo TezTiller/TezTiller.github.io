@@ -26,11 +26,16 @@
     var buy = thanks ? { k: 'book', v: 12, n: 'The Honest Podcast Guide' }
             : (/^\/check\/thanks\/?$/.test(location.pathname) ? { k: 'check', v: 149, n: 'Podcast Check' } : null);
     if (buy) {
-      var last = 0; try { last = +localStorage.getItem('thp-purchase-' + buy.k) || 0; } catch (e) {}
-      if (Date.now() - last > 3600000) {
-        gtag('event', 'purchase', { transaction_id: buy.k + '-' + Date.now(), currency: 'EUR', value: buy.v, items: [{ item_id: buy.k, item_name: buy.n, price: buy.v, quantity: 1 }] });
-        try { localStorage.setItem('thp-purchase-' + buy.k, String(Date.now())); } catch (e) {}
-      }
+      var fire = function () {
+        var last = 0; try { last = +localStorage.getItem('thp-purchase-' + buy.k) || 0; } catch (e) {}
+        if (Date.now() - last > 3600000) {
+          gtag('event', 'purchase', { transaction_id: buy.k + '-' + Date.now(), currency: 'EUR', value: buy.v, items: [{ item_id: buy.k, item_name: buy.n, price: buy.v, quantity: 1 }] });
+          try { localStorage.setItem('thp-purchase-' + buy.k, String(Date.now())); } catch (e) {}
+        }
+      };
+      // book: only when the download links opened with the key from the payment redirect
+      if (!thanks || window.thpBookOk) fire();
+      else document.addEventListener('thp-book-ok', fire, { once: true });
     }
     var s = document.createElement('script');
     s.async = true;
