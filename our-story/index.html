@@ -310,7 +310,7 @@ html.cta-hide .mobile-cta{transform:translateY(110%);visibility:hidden}
       <div style="display: flex; align-items: center; gap: 0.6vw"><span aria-hidden="true" style="width: max(14px, 1.2vw); height: max(14px, 1.2vw); border-radius: 50%; background: #000"></span><h3 class="wide" style="font-size: max(22px, 1.9vw)">Tereza</h3></div>
       <p class="txt" style="font-size: max(16px, 1.1vw); margin-top: 0.5vw">Author of The Honest Podcast Guide</p>
       <p class="txt b" style="line-height: 1.32; margin-top: 2.4vw">Tereza has spent eight years inside podcasts: producing shows, reading their statistics and fixing what kept them small. She kept seeing the same pattern. Good shows with a weak title, a cover that turned into a grey square on a phone, and a feed nobody had opened since launch day.</p>
-      <p class="txt b" style="line-height: 1.32; margin-top: 1.3vw">Before writing the book she read the RSS feeds of 5,000 active podcasts and measured the sound of 200 episodes. Two in three feeds had at least one problem. The book and the Podcast Check both grew out of that work.</p>
+      <p class="txt b" style="line-height: 1.32; margin-top: 1.3vw">The book and the Podcast Check both grew out of that work.</p>
       </div>
     </div>
     <div class="cutout" style="width: 50%; display: flex; flex-direction: column; align-items: flex-end; padding-right: 3.8vw; margin-bottom: -22vw; position: relative; z-index: 1">
@@ -332,7 +332,7 @@ html.cta-hide .mobile-cta{transform:translateY(110%);visibility:hidden}
 <!-- MANIFESTO -->
 <section class="px no-fs" style="background: #fff; padding-top: max(72px, 8vw); padding-bottom: max(72px, 8vw); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.2vw">
   <p class="wide" style="text-align: center; max-width: max(320px, 62vw); font-size: max(26px, 3vw); line-height: 1.05">More tactics don’t grow a show.</p>
-  <p class="txt b-big" style="text-align: center; max-width: max(320px, 50vw); margin-top: 1.4vw">Advice written for other platforms and other shows pulls yours in five directions at once. So we look at your show first. Every finding we give you comes ranked by weight, with the three things to do first.</p>
+  <p class="txt b-big" style="text-align: center; max-width: max(320px, 50vw); margin-top: 1.4vw">Advice written for other platforms and other shows pulls yours in five directions at once. So we look at your show first. Every finding we give you comes ranked by impact, with the three things to do first.</p>
 </section>
 
 <!-- VALUES -->
@@ -429,7 +429,7 @@ html.cta-hide .mobile-cta{transform:translateY(110%);visibility:hidden}
         <input id="nl-email" type="email" required="" placeholder="EMAIL ADDRESS" class="wide" style="flex: 1; min-width: 0; background: transparent; border: 0; color: #fff; font-size: max(14px, 1.05vw); font-weight: 500; letter-spacing: 0.04em">
         <button type="submit" class="wide" style="background: #fff; color: #000; font-size: max(14px, 1vw); padding: 1vw 1.7vw; text-align: center">Subscribe</button>
       </div>
-      <p class="txt b-sm foot-note">Once a month. Unsubscribe anytime. <a href="/privacy/" style="text-decoration: underline">Privacy policy</a>.</p>
+      <p class="txt b-sm foot-note">Once a month. Unsubscribe any time. <a href="/privacy/" style="text-decoration: underline">Privacy policy</a>.</p>
       <a href="https://www.instagram.com/thehonestpodcastguide/" rel="me" class="txt b-sm" style="display: inline-flex; align-items: center; gap: 10px; margin-top: max(18px, 1.8vw); text-decoration: none"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Follow us on Instagram <span style="text-decoration: underline">@thehonestpodcastguide</span></span></a>
     </form>
   </div>
@@ -482,7 +482,7 @@ class Component extends DCLogic {
       resetForm: this.resetForm,
       ...(() => {
         const V = [
-          { title: 'Measured first', text: 'We read 5,000 podcast feeds and measured 200 episodes before we wrote anything down. Quotes stay in their original language, with the name of the person who said them.' },
+          { title: 'Measured first', text: 'We read 5,000 RSS feeds, measured the loudness of 200 episodes and compared 944 shows in Apple’s charts before we wrote anything down. The numbers and the method are on this site.' },
           { title: 'What changed', text: 'Platforms change their rules without warning. The Status newsletter tells you which rule moved and in which month.' },
           { title: 'A human checks', text: 'AI helps us measure loudness and run searches. A person reviews every finding, separates your mistakes from your host’s limits, and writes down what we couldn’t assess.' }
         ];
