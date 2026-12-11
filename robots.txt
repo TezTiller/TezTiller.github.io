@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thehonestpodcast.com/sitemap.xml

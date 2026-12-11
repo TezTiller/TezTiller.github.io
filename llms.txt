@@ -1,0 +1,28 @@
+# The Honest Podcast
+
+> Guidance for podcasters: what Spotify, Apple Podcasts and YouTube actually say, our own measurements of 5,000 podcast feeds, a book (The Honest Podcast Guide, €12, EPUB and PDF) and a paid review of a show (Podcast Check, €149, written report within five working days).
+
+Key facts from our own research (December 2026): 67% of 4,941 active English-language podcast feeds had at least one problem; 35% had no owner email; 17% start most episode titles with a number; only 44 of 200 latest episodes were within Apple’s loudness target of −16 LUFS ±1.
+
+## Research
+- [What 5,000 podcast feeds show](https://thehonestpodcast.com/research/5000-podcast-feeds/): We read the RSS feeds of 5,000 random active English-language podcasts and measured the loudness of 200 episodes. 67% of feeds had at least one fixable problem; 44 of 200 episodes met Apple’s loudness target.
+
+## Products
+- [Podcast Check](https://thehonestpodcast.com/check/): a person reviews your whole show (feed, metadata, sound, platforms) against platform documentation; €149, report within five working days.
+- [The Honest Podcast Guide](https://thehonestpodcast.com/book/): the book, 180 pages, EPUB and PDF, €12 direct, with updates by email. A free 20-page sample PDF is on the page.
+- [Free guides](https://thehonestpodcast.com/free/): how podcast advertising works; how to pitch your podcast to brands.
+
+## Articles
+- [Your episode title is the reason to click](https://thehonestpodcast.com/articles/episode-titles/): Why the title does more work than the cover.
+- [The first minute](https://thehonestpodcast.com/articles/first-minute/): Where most new listeners decide to stay.
+- [Who owns your feed owns your show](https://thehonestpodcast.com/articles/own-your-feed/): Why you should control your RSS feed.
+- [Podcast SEO without myths](https://thehonestpodcast.com/articles/podcast-seo/): What Apple, Spotify, YouTube and Google actually read when they rank a podcast, and which popular SEO tips have nothing behind them.
+- [How Apple Podcasts charts work](https://thehonestpodcast.com/articles/apple-podcasts-charts/): What Apple counts for Top Shows and Trending Episodes, why reviews do not move you, and which of your categories puts you in a chart.
+- [What Spotify counts and ranks](https://thehonestpodcast.com/articles/what-spotify-counts/): Plays from 30 seconds, streams from 60, charts by weekly unique audience: how Spotify measures a podcast and what feeds its recommendations.
+- [How YouTube treats a podcast](https://thehonestpodcast.com/articles/podcast-on-youtube/): On YouTube a show is a playlist and an episode is a video. What YouTube measures, what thumbnails and chapters do, and which views to report.
+- [Downloads are not listeners](https://thehonestpodcast.com/articles/downloads-are-not-listeners/)
+- [How platforms count your listeners](https://thehonestpodcast.com/articles/how-platforms-count/)
+
+## About
+- [Our story](https://thehonestpodcast.com/our-story/): who runs The Honest Podcast (It’s Tiller s.r.o., Prague) and how we work.
+- Contact: tereza@thehonestpodcast.com
