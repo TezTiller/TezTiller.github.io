@@ -14,15 +14,15 @@ Key facts from our own research (December 2026): 74% of 4,941 active English-lan
 - [Free guides](https://thehonestpodcast.com/free/): how podcast advertising works; how to pitch your podcast to brands; The Honest Podcast Report 2026.
 
 ## Articles
-- [Your episode title is the reason to click](https://thehonestpodcast.com/articles/episode-titles/): Why the title does more work than the cover.
-- [The first minute](https://thehonestpodcast.com/articles/first-minute/): Where most new listeners decide to stay.
-- [Who owns your feed owns your show](https://thehonestpodcast.com/articles/own-your-feed/): Why you should control your RSS feed.
+- [Your episode title is the reason to click](https://thehonestpodcast.com/articles/episode-titles/): Apple names the episode title among the fields its search reads; the cover is not one of them. How to write a podcast episode title: a name and a claim.
+- [The first minute](https://thehonestpodcast.com/articles/first-minute/): Spotify counts a play only after 30 seconds and a stream after 60. What the first minute of a podcast episode has to do, and four questions to test yours.
+- [Who owns your feed owns your show](https://thehonestpodcast.com/articles/own-your-feed/): Apps take your podcast from one file, the RSS feed. Who controls it, what to check before you switch hosting, and four questions to ask your host.
 - [Podcast SEO without myths](https://thehonestpodcast.com/articles/podcast-seo/): What Apple, Spotify, YouTube and Google actually read when they rank a podcast, and which popular SEO tips have nothing behind them.
 - [How Apple Podcasts charts work](https://thehonestpodcast.com/articles/apple-podcasts-charts/): What Apple counts for Top Shows and Trending Episodes, why reviews do not move you, and which of your categories puts you in a chart.
 - [What Spotify counts and ranks](https://thehonestpodcast.com/articles/what-spotify-counts/): Plays from 30 seconds, streams from 60, charts by weekly unique audience: how Spotify measures a podcast and what feeds its recommendations.
 - [How YouTube treats a podcast](https://thehonestpodcast.com/articles/podcast-on-youtube/): On YouTube a show is a playlist and an episode is a video. What YouTube measures, what thumbnails and chapters do, and which views to report.
-- [Downloads are not listeners](https://thehonestpodcast.com/articles/downloads-are-not-listeners/)
-- [How platforms count your listeners](https://thehonestpodcast.com/articles/how-platforms-count/)
+- [Downloads are not listeners](https://thehonestpodcast.com/articles/downloads-are-not-listeners/): A podcast download is a file leaving a server, not a person listening. What downloads, plays, audience and listening time each tell you.
+- [How platforms count your listeners](https://thehonestpodcast.com/articles/how-platforms-count/): Downloads, plays, streams and views: what each really measures and where the rule comes from.
 
 ## About
 - [Our story](https://thehonestpodcast.com/our-story/): who runs The Honest Podcast (It’s Tiller s.r.o., Prague) and how we work.
