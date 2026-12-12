@@ -65,14 +65,15 @@
     document.body.appendChild(d);
   }
 
-  var css = '#thp-consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:640px;margin:0 auto;background:#000;color:#fff;border:1px solid #3c3c3c;padding:18px 20px;display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap;font-family:"Mona Sans",Arial,sans-serif;font-size:15px;line-height:1.45}' +
-    '#thp-consent p{margin:0;flex:1 1 300px}#thp-consent a{color:#fff;text-decoration:underline}' +
+  var css = '#thp-consent{position:fixed;right:16px;bottom:16px;z-index:9999;width:min(400px,calc(100vw - 32px));background:#000;color:#fff;border:1px solid #3c3c3c;padding:18px 20px;display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap;font-family:"Mona Sans",Arial,sans-serif;font-size:15px;line-height:1.45}' +
+    '#thp-consent p{margin:0;flex:1 1 100%}#thp-consent a{color:#fff;text-decoration:underline}' +
     '#thp-consent .thp-c-btns{display:flex;gap:10px;flex:0 0 auto}' +
     '#thp-consent button{font:inherit;cursor:pointer;padding:10px 20px;min-width:110px;border:1px solid #fff;background:#000;color:#fff}' +
     '#thp-consent button[data-v=granted]{background:#fff;color:#000}' +
     '#thp-consent button:focus-visible{outline:2px solid #fff;outline-offset:2px}' +
-    '@media (max-width:640px){#thp-consent{top:0;bottom:auto;left:0;right:0;max-width:none;border-width:0 0 1px;padding:10px 14px;gap:8px 12px;font-size:13px;line-height:1.35}' +
-    '#thp-consent p{flex:1 1 100%}#thp-consent .thp-c-btns{flex:1 1 100%}#thp-consent button{flex:1;min-width:0;padding:9px 12px;text-align:center}}';
+    // phones and tablets: below the header, so the logo and the menu stay free and the buttons at the bottom of the hero too
+    '@media (max-width:1000px){#thp-consent{top:68px;bottom:auto;left:12px;right:12px;width:auto;max-width:560px;margin:0 auto;padding:12px 14px;gap:10px 12px;font-size:13px;line-height:1.35}' +
+    '#thp-consent .thp-c-btns{flex:1 1 100%}#thp-consent button{flex:1;min-width:0;min-height:44px;padding:9px 12px;text-align:center}}';
 
   function init() {
     var st = document.createElement('style');
@@ -90,6 +91,9 @@
       if (href.indexOf('#cookie-settings') !== -1) { e.preventDefault(); banner(); return; }
       if (href.indexOf('buy.stripe.com') !== -1) {
         track('begin_checkout', { currency: 'EUR', value: 12, items: [{ item_id: 'book', item_name: 'The Honest Podcast Guide', price: 12 }] });
+      } else if (a.hasAttribute('download') || /\.(pdf|csv)$/.test(href)) {
+        // the folder of the PDFs is not public: send the file name only
+        track('file_download', { file_name: href.split('/').pop() });
       } else if (href.indexOf('/check/#order') !== -1 || href === '#order') {
         track('order_check_click', { link_text: (a.textContent || '').trim().slice(0, 60) });
       }

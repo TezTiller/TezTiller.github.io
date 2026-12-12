@@ -14,7 +14,8 @@
     var body = new URLSearchParams();
     body.append(MAP.source, source + ' | ' + location.pathname);
     Object.keys(fields || {}).forEach(function (k) { if (MAP[k] && fields[k]) body.append(MAP[k], fields[k]); });
-    try { return fetch(URL, { method: 'POST', mode: 'no-cors', body: body }).catch(function () {}); } catch (e) { return Promise.resolve(); }
+    // resolves to true when the request left the browser, false when the connection failed
+    try { return fetch(URL, { method: 'POST', mode: 'no-cors', body: body }).then(function () { return true; }, function () { return false; }); } catch (e) { return Promise.resolve(false); }
   };
   // Forms rendered by the page component call this before they show their thank-you state.
   window.thpSubmit = function (f) {
@@ -35,10 +36,16 @@
     if (em) {
       e.preventDefault(); e.stopPropagation();
       if (f.checkValidity && !f.checkValidity()) { f.reportValidity(); return; }
-      window.thpSend('newsletter', { email: em.value.trim(), newsletter: 'yes' });
-      var btn = f.querySelector('button[type=submit]');
-      em.value = ''; em.placeholder = 'THANK YOU. YOU ARE ON THE LIST.'; em.disabled = true;
-      if (btn) { btn.textContent = 'Done'; btn.disabled = true; }
+      var btn = f.querySelector('button[type=submit]'), msg = f.querySelector('[data-nl-msg]');
+      if (!msg) {
+        msg = document.createElement('p'); msg.className = 'txt b-sm'; msg.setAttribute('data-nl-msg', ''); msg.setAttribute('role', 'status');
+        msg.style.cssText = 'margin-top:12px;font-weight:650'; em.parentNode.insertAdjacentElement('afterend', msg);
+      }
+      if (btn) btn.disabled = true;
+      window.thpSend('newsletter', { email: em.value.trim(), newsletter: 'yes' }).then(function (ok) {
+        if (ok === false) { msg.textContent = 'That did not go through. Check your connection and try again.'; if (btn) btn.disabled = false; return; }
+        msg.textContent = 'Thank you. You are on the list.'; em.value = ''; em.disabled = true; if (btn) btn.textContent = 'Done';
+      });
       return;
     }
     // Free guides on /free/: email (and optional newsletter consent), then the download link.
@@ -50,9 +57,12 @@
       if (err) err.hidden = true;
       var nl = f.querySelector('input[name=newsletter]');
       window.thpSend(f.getAttribute('data-source') || 'free', { email: input.value.trim(), newsletter: nl && nl.checked ? 'yes' : '' });
-      f.hidden = true;
-      var done = f.parentNode.querySelector('[data-done]');
-      if (done) { done.hidden = false; var a = done.querySelector('a'); if (a) a.focus(); }
+      // one email opens every download on the page
+      Array.prototype.forEach.call(document.querySelectorAll('.free-form'), function (x) {
+        var d = x.parentNode.querySelector('[data-done]');
+        x.hidden = true; if (d) d.hidden = false;
+      });
+      var link = f.parentNode.querySelector('[data-done] a'); if (link) link.focus();
       return;
     }
     // Book order on /book/.

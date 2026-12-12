@@ -11,7 +11,8 @@ Key facts from our own research (December 2026): 74% of 4,941 active English-lan
 ## Products
 - [Podcast Check](https://thehonestpodcast.com/check/): a podcast audit done by a person, who reviews your whole show (feed, metadata, sound, platforms) against platform documentation; €149, report within five working days.
 - [The Honest Podcast Guide](https://thehonestpodcast.com/book/): the book, 185 pages, EPUB and PDF, €12 direct, with updates by email. A free sample PDF of the opening pages is on the page.
-- [Free guides](https://thehonestpodcast.com/free/): how podcast advertising works; how to pitch your podcast to brands; The Honest Podcast Report 2026.
+- [Free downloads](https://thehonestpodcast.com/free/): The Honest Podcast Report 2026 (PDF), How podcast advertising works (PDF guide), Pitch your podcast to brands (PDF deck with a ten-slide template), and the opening pages of the book.
+- [Full text of the main pages](https://thehonestpodcast.com/llms-full.txt)
 
 ## Articles
 - [Your episode title is the reason to click](https://thehonestpodcast.com/articles/episode-titles/): Apple names the episode title among the fields its search reads; the cover is not one of them. How to write a podcast episode title: a name and a claim.

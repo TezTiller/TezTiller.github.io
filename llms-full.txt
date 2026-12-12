@@ -1,0 +1,1632 @@
+# The Honest Podcast: full text
+
+The text of the main pages of thehonestpodcast.com in one file. The short index is at https://thehonestpodcast.com/llms.txt
+
+---
+
+URL: https://thehonestpodcast.com/
+
+# Your show isn’t growing? Let’s find out why.
+
+A person checks your show against what Spotify, Apple and YouTube actually say, and tells you the three things to change first.
+
+Order a Podcast Check · €149
+
+See example findings →
+
+## Podcast Check
+
+Your Check report ranks every finding by impact, with the three to fix first. €149 for your whole podcast, report within five working days of payment.
+
+Order a Podcast Check · €149
+
+### Read by a person
+AI helps us measure. A person checks every finding before you see it.
+
+### Your own episodes
+Every finding shows the change on your real titles and descriptions.
+
+### Step by step
+What to change, where to find it in the app, and how long it takes.
+
+### No logins
+We only need your RSS feed or a link to your show.
+
+Example finding
+
+Titles and the first minute · Does the title say what’s inside?
+
+## Your titles hide your guests
+
+People search for guests by name. Your titles open with the episode number, so the name lands at the end, where apps often cut it off.
+
+An invented example. Your report has findings like this for your own episodes, ranked by impact.
+
+Before
+Ep. 47 | Burnout after ten years in tech, with Dr. Jana Brandt
+
+After
+Dr. Jana Brandt on burnout after ten years in tech
+
+How to test it
+Search the guest’s name in Spotify and Apple Podcasts. Your episode should show up.
+
+Time
+About 10 minutes per episode
+
+## More findings like this
+
+Invented examples, one for each thing we check. The numbers come from our own checks in December 2026
+(the feeds of 5,000 active English-language shows, the loudness of 200) and from Apple and Spotify help pages.
+
+Rhythm · Do new episodes arrive when people expect them?
+
+### Your release day moves every week
+Your last ten episodes came out on six different weekdays. Listeners who wait for the next one stop checking.
+Before
+New episode whenever it is ready
+
+After
+Every Tuesday at 6 am, and the day is in the show description
+
+How to test it
+Look at the dates of your last ten episodes in your hosting dashboard.
+
+Time
+5 minutes
+
+What it’s about · Does the show say what it is in one line?
+
+### Your show description says almost nothing
+In our check of 5,000 active English-language shows, one in eight had a show description under 100 characters. Search has nothing to match.
+Before
+Conversations about life, work and everything in between.
+
+After
+Weekly interviews with nurses about night shifts, burnout and leaving the job, and what made them stay.
+
+How to test it
+Read your show description aloud to a stranger. Ask who it is for.
+
+Time
+20 minutes
+
+Sound and details · Is it as loud as the apps expect?
+
+### Your episodes are quiet and the peaks clip
+Apple recommends about −16 LUFS with true peaks no higher than −1 dB. In our measurement of 200 shows, one file in four peaked above 0 dB.
+Before
+−22 LUFS, true peak +0.4 dB
+
+After
+−16 LUFS, true peak −1 dB
+
+How to test it
+Measure one episode with a free loudness meter, the same way every time.
+
+Time
+5 minutes, one setting in your export
+
+Your hosting · Can the platforms reach you?
+
+### Nobody can verify your show on Spotify
+Spotify sends the verification code to the owner email in your RSS feed. Yours is empty, so the code goes nowhere.
+Before
+Owner email in the feed: empty
+
+After
+Owner email in the feed: an address you read every week
+
+How to test it
+Open your RSS feed and search for itunes:email.
+
+Time
+2 minutes in your host’s settings
+
+New · The Honest Podcast Report 2026
+
+## What 5,000 podcast feeds show
+
+74%
+of active podcasts have something in their feed they can fix themselves.
+
+46%
+have a hard error, such as a title against Apple’s rules or an empty description.
+
+42%
+put their latest episodes on YouTube. Only 9% of those link to the audio.
+
+Read the report
+Get the PDF, free
+
+## Prefer to do it yourself?
+
+The Honest Podcast Guide shows you how to run the Check on your own show. €12, updates to this edition included.
+
+Buy the book · €12
+
+### 23 chapters
+From your cover to your RSS feed, in the order listeners meet your show.
+
+### Built on 5,000 feeds
+Before writing a rule down, we read the RSS feeds of 5,000 active podcasts and measured the loudness of 200 episodes.
+
+### Updates included
+When a platform changes a rule, buyers get a dated update by email.
+
+### Check it yourself
+An AI prompt inside helps you apply each chapter to your own show.
+
+## Free downloads
+A report, a guide and a deck for podcasters. PDFs, free for an email address.
+Free report · 20 slides · PDF
+
+### The Honest Podcast Report 2026
+
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Get the PDF
+Free guide · 24 pages · PDF
+
+### How podcast advertising works
+
+What a brand buys, how the ad is measured, and what a small show can sell.
+Get the PDF
+Free deck · 40 slides · PDF
+
+### Pitch your podcast to brands
+
+What marketers look for in a show, and a ten-slide template you fill in.
+Get the PDF
+
+## Find out what’s holding your show back
+
+Send us your show today. Within five working days of payment you know what to change first.
+
+Order a Podcast Check
+
+€149 · we reply within one working day
+
+---
+
+URL: https://thehonestpodcast.com/report/
+
+# The Honest Podcast Report 2026
+
+What we found in 5,000 podcast feeds and in a YouTube search for 399 shows. December 2026.
+
+Get the PDF, free
+Read the results
+
+## It’s not the show. It’s the settings.
+We read the RSS feeds of 5,000 random active English-language podcasts. Three in four had something the podcaster can fix on any hosting provider, in the text or in a setting. Among the most popular shows it was still two in three.
+Whether a feed carries the newer tags apps use depends mostly on the hosting provider, not on the podcaster.
+Common problems
+Hosting providers
+Loudness
+YouTube
+What to fix
+Method and how to cite
+
+The full report, 20 slides, free
+
+## Three numbers
+74%
+of active podcast feeds had something the podcaster can fix on any host (3,638 of 4,941).
+
+46%
+had a hard error: a title against Apple’s rules, an empty or very short description, a small cover or a missing field (2,263 feeds).
+
+42%
+of 399 shows had one of their two latest episodes on YouTube. Only 9% of those linked from the description to the audio.
+
+## What are the most common problems in podcast feeds?
+
+- No link in most recent episode descriptions: 46%
+
+- No owner email in the feed: 35%
+
+- Most recent episode titles start with a number: 17%
+
+- Show description under 100 characters: 13%
+
+- Episode descriptions under 100 characters: 10%
+
+- Latest gap more than three times the usual one, and over three weeks: 9%
+
+- Show name repeated in most recent episode titles: 7%
+
+- Two or more recent episodes with the same title: 5%
+
+- Cover art smaller than 1,400 pixels: 4%
+
+Share of 4,941 feeds. The missing owner email is often a hosting default, so it is not counted in the 74% and 46%. Spotify sends the code that proves a show is yours to this address. Apple’s RSS guide asks podcasters not to put the episode number in the title, and 1,400 pixels is Apple’s minimum for a cover.
+
+## Do popular podcasts make fewer mistakes?
+A little fewer. Among the most popular shows, 67% had something to fix. Among all others, 77%. The most popular shows started most episode titles with a number more often: 20% against 16%.
+Most popular: Podcast Index popularity score 7 to 9, 1,551 feeds. All others: score 0 to 6, 3,390 feeds.
+
+67%
+of the most popular shows
+
+77%
+of all others
+
+## Which podcast hosting providers support the newer tags?
+For podcast:guid and podcast:locked the share per provider is mostly close to 0% or 100%, which means the provider decides, not the podcaster. Transcripts and chapters vary more. Across all feeds, 41% had podcast:guid, 43% podcast:locked, 28% a transcript tag and 6% a chapters tag.
+podcast:guid is a permanent ID for the show that survives a move to another host or address. podcast:locked tells other platforms that nobody else may import the show.
+Swipe the table to see every column →
+
+Hosting provider | Feeds | Owner email shown | podcast:guid | podcast:locked | Transcript tag | Chapters tag | Something to fix
+Spotify for Creators | 1,022 | 74% | 0.1% | 0.1% | 7% | 0% | 79%
+Buzzsprout | 701 | 27% | 100% | 100% | 55% | 19% | 69%
+Spreaker | 431 | 100% | 100% | 76% | 61% | 0% | 77%
+Podbean | 369 | 0.3% | 0.3% | 0% | 19% | 13% | 79%
+RSS.com | 280 | 0% | 100% | 100% | 17% | 6% | 63%
+Libsyn | 241 | 99% | 2% | 97% | 11% | 0% | 68%
+Riverside | 173 | 100% | 0% | 0% | 99% | 0% | 81%
+Megaphone | 162 | 98% | 0.6% | 0.6% | 2% | 0.6% | 77%
+Transistor | 141 | 45% | 100% | 100% | 38% | 17% | 72%
+Captivate | 141 | 1% | 100% | 99% | 32% | 21% | 61%
+SoundCloud | 125 | 99% | 0.8% | 0% | 0% | 0% | 96%
+Acast | 112 | 100% | 0% | 0% | 0% | 0% | 46%
+Simplecast | 97 | 95% | 0% | 0% | 0% | 0% | 47%
+
+Providers with at least 97 feeds in the sample, identified by the address of the audio files. Tags count when present in the feed or in any of the 30 most recent episodes. “Something to fix” counts the podcaster’s own items, without the owner email and these tags. Several providers hide the owner email by default to protect podcasters from spam. Spreaker fills in its own address by default, so its 100% is not the podcaster’s email. Download this table as CSV
+.
+
+## How loud are podcasts?
+Most are too quiet. Apple recommends −16 LUFS ±1 dB with a true peak no higher than −1 dBFS. The median episode was at −18.3 LUFS, and 24% had a true peak above 0 dBTP, so they can distort on playback.
+Latest episode of 200 spoken-word shows. Too quiet: below −17 LUFS. Too loud: above −15 LUFS.
+
+- Too quiet: 63%
+
+- On target: 22%
+
+- Too loud: 15%
+
+## What does a typical active podcast look like?
+7
+days between episodes, the median. 61% publish weekly or more often.
+
+37
+minutes, the median episode. 24% are under 20 minutes, 21% over an hour.
+
+62
+episodes, the median catalogue of an active show.
+
+Charts follow the first category in the feed. In Apple’s US category charts on December 7, 2026, only 1 of 458 shows with a different second category made that category’s top 50. A subcategory puts a show in a much smaller chart: on December 11, 2026, only 20 of the top 100 shows in Entrepreneurship were also in the top 100 of Business, and only 2 of the top 100 in Personal Journals in the top 100 of Society & Culture. 63% of feeds whose first category has subcategories filled one in. No platform other than Apple documents any use of the subcategory.
+
+## How many podcasts are on YouTube?
+42%
+had one of their two latest episodes there (168 of 399), 96% of them as the full episode.
+
+15%
+had a channel with the show’s name and at least 10 videos, but not the latest episodes.
+
+20%
+of the episodes on YouTube had chapters from 0:00 in the description.
+
+9%
+of the episodes on YouTube linked to the show in a podcast app.
+
+399 random active shows from the sample, searched on December 11, 2026. 71% of the episodes on YouTube kept the same title as in the feed. The most popular shows were not there more often: 37% against 44%. A channel under a different name can be missed, so these shares are a lower bound.
+
+## What can you fix today?
+
+### Yourself
+
+- Take the number out of the title and put it in the episode number field.
+
+- Write a show description a stranger understands in its first sentence.
+
+- Give every episode its own notes, longer than one line, with at least one link.
+
+- Upload a cover of at least 1,400 pixels and check it at thumbnail size.
+
+- Measure loudness before you publish. Aim for −16 LUFS.
+
+- On YouTube, add chapters and a link to the audio.
+
+### In your hosting
+
+- Show the owner email in the feed, at least while you claim the show on Spotify.
+
+- Turn on podcast:guid and podcast:locked if your host offers them.
+
+- Turn on transcripts and chapters.
+
+- If your host offers none of this, ask when it will.
+
+Have your show checked · €149
+Do it yourself with the book · €12
+
+## How we measured it
+We drew 5,000 shows at random from the 276,353 active English-language podcasts in the Podcast Index public database of December 5, 2026 (active: at least one episode in the previous 90 days). We read the feeds on December 11, 2026 with an XML parser; 4,941 could be read. For each feed we looked at the show fields and its 30 most recent episodes.
+YouTube: 399 shows from the sample, searched by the titles of their two latest episodes and by show name, December 11, 2026. Loudness: the latest episode of 200 spoken-word shows from the same population, measured with FFmpeg 9.0 (ebur128). Charts: 944 shows in the top 50 of 19 US category charts on Apple Podcasts, December 7, 2026. We publish no show names. More detail on the research page
+.
+
+## Using these numbers
+You may quote and reuse these figures with a link to this page (licence CC BY 4.0).
+Cite as: The Honest Podcast, “The Honest Podcast Report 2026: What 5,000 podcast feeds show”, December 2026, thehonestpodcast.com/report/.
+Get the PDF, free
+
+---
+
+URL: https://thehonestpodcast.com/research/5000-podcast-feeds/
+
+# What 5,000 podcast feeds show
+
+Our own measurement. December 2026.
+
+## The short answer
+
+Three in four active podcasts have something in their RSS feed the podcaster can fix on any hosting provider, in the text or in a setting. 46% have a hard error, such as a title against Apple’s rules, an empty description or a small cover. In sound, only 44 of 200 latest episodes were within Apple’s loudness target of −16 LUFS ±1.
+
+## How we measured it
+
+We drew 5,000 shows at random from the 276,353 active English-language podcasts in the Podcast Index public database of December 5, 2026. Active means at least one episode in the previous 90 days. We read the feeds on December 11, 2026 with an XML parser; 4,941 could be parsed. For each feed we looked at the show fields and at its 30 most recent episodes.
+
+For sound, we downloaded the latest episode of 200 spoken-word shows drawn at random from the same population and measured integrated loudness and true peak with FFmpeg 9.0 (filter ebur128). 203 were tried, 200 measured.
+
+## What the feeds show
+
+Finding | Feeds | Share
+Something the podcaster can fix on any host: one of the errors below or a missed recommendation (links, gaps, release times, emoji, website link, serial numbering) | 3,638 | 74%
+A hard error in the podcaster’s hands, such as the titles, descriptions and covers below (the owner email not counted) | 2,263 | 46%
+No link in most recent episode descriptions | 2,283 | 46%
+No owner email, or an empty one, so an app such as Spotify has nowhere to send a verification code | 1,734 | 35%
+Most recent episode titles start with a number ("Episode 112:", "#112", "112.") | 855 | 17%
+Show description shorter than 100 characters | 619 | 13%
+Episode descriptions shorter than 100 characters (median of the recent episodes) | 473 | 10%
+Latest gap longer than three times the usual one and longer than three weeks | 439 | 9%
+Show name repeated in most recent episode titles | 329 | 7%
+Two or more recent episodes with the same title | 231 | 5%
+Cover art smaller than 1,400 pixels, Apple’s minimum | 191 | 4%
+
+The missing owner email is often a default of the hosting provider, not a choice of the creator, so neither share above counts it. Files listed with a length of zero are a hosting default too and are left out as well.
+
+## What the sound shows
+
+- 44 of 200 episodes (22%) were within −16 LUFS ±1, Apple’s recommended loudness for spoken word.
+
+- 126 of 200 (63%) were quieter than −17 LUFS.
+
+- 30 of 200 (15%) were louder than −15 LUFS.
+
+- 48 of 200 (24%) had a true peak above 0 dBTP, so they can clip on playback.
+
+## What to do with it
+
+None of this needs new equipment. Every item in the table is text or a setting in your hosting provider. The Honest Podcast Guide
+explains each one, chapter by chapter, and the Podcast Check
+runs the same tests on your own show and tells you what to fix first.
+
+## Using these numbers
+
+You may quote these figures with a link to this page. Cite as: The Honest Podcast, “What 5,000 podcast feeds show”, December 2026, thehonestpodcast.com/research/5000-podcast-feeds/. Results are aggregated; we publish no show names. The same feeds by hosting provider, and what we found on YouTube, are in The Honest Podcast Report 2026
+.
+
+---
+
+URL: https://thehonestpodcast.com/check/
+
+# Podcast Check
+
+A person goes through your show the way a new listener finds it, then tells you what to fix first. €149 for your whole podcast, no VAT added. Report within 5 working days of payment.
+
+Order a Check · €149
+
+## How it works. Three steps.
+
+Two minutes, no account, no sales call.
+
+### 01 You send
+Your RSS feed or a link to your show, your email and what matters most to you.
+
+### 02 We confirm, you pay
+We go through your order and send a payment link. If we need more details, we ask first.
+
+### 03 You get your Check report
+We go through your show and tell you what to fix first, with before and after on your own episodes. Within five working days of payment.
+
+## What you get
+
+One Check report as a PDF, written for your show: a podcast audit with four to nine findings, ranked by impact. Below is an example of one finding.
+
+### What works
+We start with what you should keep doing.
+
+### Three things first
+If you only have time for three changes, here they are.
+
+### Before and after
+Each change shown on your own titles, and where to find it in the app.
+
+### Yours or your host’s
+What you can fix yourself, and what your hosting controls.
+
+Example finding
+
+What it’s about · Can people read your cover on a phone?
+
+## Your cover disappears on a phone
+
+Most people see your cover as a small square in a list. Your show name is set in thin script, so at that size nobody can read it.
+
+An invented example. Your report has findings like this for your own show, ranked by impact. See four more examples
+.
+
+Before
+Eight words in a thin script font
+
+After
+Two words in bold, readable at thumbnail size
+
+How to test it
+Shrink your cover to the size of your thumbnail. Can you still read the name?
+
+Time
+About an hour with your designer
+
+## Order a Podcast Check
+
+€149 for your whole podcast, no VAT added. A short form, no registration. You pay only after we confirm your order.
+
+“I read every order myself.” Author of The Honest Podcast Guide · Our story
+
+What happens next
+
+1 · We go through your order. If we need more details, we ask.
+
+2 · You get a payment link or an invoice and pay it.
+
+3 · Your Check report arrives within five working days of payment. Questions about it? Reply to the email.
+
+## Questions
+
+What people ask before they order.
+
+What does it cost?−
+€149 for your whole podcast, not per episode.
+
+What do you check?+
+Five areas, in the order a new listener meets your show. Rhythm: do episodes arrive when people expect them. What it’s about: name, cover, show description and categories. Titles and the first minute. Sound: loudness and peaks. Your hosting: what your host controls in your RSS feed. We also search for your show and your latest episodes in Apple Podcasts and on the web.
+
+Is my show too small for a Check?+
+No. A Check looks at how your show is set up and presented, not at how many people listen. If we can’t help your show, we tell you before you pay.
+
+What if you can’t help my show?+
+We tell you before you pay. You pay nothing.
+
+How fast is it, and how do I pay?+
+We reply within one working day. If we need more details about your show, we ask first. Then you get a payment link or an invoice, due within 14 days. Your Check report arrives within five working days of payment.
+
+Can I cancel?+
+Yes, until we start your Check. Write to us and we cancel the payment request, or refund you in full if you have already paid.
+
+I don’t know my RSS feed. What now?+
+Paste the link to your show on Spotify or Apple Podcasts. We find the feed.
+
+Who does the Check?+
+The author of The Honest Podcast Guide reads your show and writes every finding. AI helps measure sound and run search tests.
+
+I’m not in the eurozone. Can I pay?+
+Yes. The price is in euros. You pay by card and your bank converts the amount to your currency.
+
+Is there a cheaper way?+
+Yes. The Honest Podcast Guide is an ebook for €12. It takes you through the same five areas so you can check your show yourself. The contents and a sample are on the book page
+.
+
+Can I get an invoice for my company?+
+Yes. Add your company name and VAT ID in the order form.
+
+Does it work for shows not in English?+
+Yes. We also check shows in Spanish and Czech. For other languages, write to us before you order.
+
+---
+
+URL: https://thehonestpodcast.com/book/
+
+# The Honest Podcast Guide
+
+Everything we look at in a Podcast Check, so you can check your show yourself. 23 chapters, €12, updates to this edition included.
+
+Buy the book · €12
+
+## What 5,000 podcast feeds show
+
+Before writing the book, we read the RSS feeds of 5,000 active English-language podcasts, drawn at random from the Podcast Index, measured the sound of 200 of them and looked up 399 on YouTube. December 2026. The full results open the book.
+
+74%
+had something in the feed the podcaster can fix on any hosting provider
+
+35%
+had no owner email, so Spotify has nowhere to send a verification code
+
+17%
+start most episode titles with a number
+
+9%
+of podcast episodes on YouTube link to the audio version
+
+Read the first 19 pages · PDF
+
+See the full data and method
+
+## What’s inside. 23 chapters.
+
+In the order a listener meets your show, from the cover to the moment they tell a friend.
+
+### What it says
+1 Positioning · 2 Name and cover · 3 Titles and descriptions · 4 Show details
+
+### How it sounds
+5 Loudness · 6 The trailer and the first minute · 7 Holding attention · 8 Length and frequency · 9 Seasons
+
+### Where it lives
+10 RSS and hosting · 11 Distribution · 12 Spotify · 13 Apple Podcasts · 14 YouTube · 15 Video
+
+### How it grows
+16 Clips · 17 Your website and newsletter · 18 Measurement · 19 Ads · 20 Memberships · 21 Paid promotion
+
+### How it’s found
+22 How people find shows today · 23 What AI search changes
+
+## Get the book
+
+Ebook, €12. EPUB and PDF, download right after payment. The price is in euros; outside the eurozone your bank converts it to your currency.
+
+Buy the book · €12 · EPUB and PDF
+
+Updates includedUpdates to this edition come to the email you pay with.
+
+## Which one is right for you?
+
+Podcast Check
+
+The book
+
+Who does the work
+Podcast Check: We go through your show
+The book: You, with the book as your guide
+
+What you get
+Podcast Check: A Check report written for your show
+The book: An ebook with 23 chapters
+
+Before and after
+Podcast Check: On your own episodes
+The book: Examples you apply yourself
+
+Time
+Podcast Check: Report within 5 working days of payment
+The book: Read at your own pace
+
+Price
+Podcast Check: €149 for your whole podcast
+The book: €12, updates included
+
+Order a Check · €149
+
+Buy the book · €12
+
+---
+
+URL: https://thehonestpodcast.com/articles/downloads-are-not-listeners/
+
+# Downloads are not listeners
+
+What a download can and can’t tell you about your audience. 6 December 2026.
+
+All articles →
+
+## A download is a file leaving a server.
+
+Your host counts a download when an app fetches an episode file. Nobody has to press play for that to happen. Hosts that follow the IAB guidelines filter out bots and count one device once a day.
+
+Apps fetch new episodes on their own when a listener follows your show. One person with a phone and a laptop can count twice. A person who stopped listening can keep counting for weeks. Apple pauses automatic downloads only after more than 15 days without a play and five unplayed episodes.
+
+So a download tells you that a file moved. It can’t tell you that someone heard it. Four numbers get you closer, and each one answers a different question:
+
+- 1Downloads
+
+- 2Plays and streams
+
+- 3Audience
+
+- 4Listening time
+
+Free PDF: How podcast advertising works
+, with a chapter on which number to report.
+
+## Four questions for any number.
+
+Ask them before you put a figure in a report, a pitch deck or a sponsor email.
+
+### Which unit is this?
+A download, a play, a stream and a view are counted by different rules. Never add them together.
+
+### Compared with what?
+Compare a number with the same number from your own show, not with another show’s chart.
+
+### Since when?
+Platforms change how they count. Spotify counts a play from 30 seconds of listening, as of 11 June 2026.
+
+### Who stayed?
+Listening time shows whether people heard the episode. That matters more to a sponsor than the size of the first number.
+
+## Not sure which of your numbers to trust?
+
+A Podcast Check needs no logins. If you send us your stats, the Check report also tells you which figures to report and which to drop.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free guide · 24 pages · PDF
+
+## How podcast advertising works
+What a brand buys, how the ad is measured, and what a small show can sell.
+Get the free PDF
+
+## Read next
+
+- How platforms count your listeners
+
+- What Spotify counts and ranks
+
+- The first minute
+
+## Sources
+
+- IAB Tech Lab: Podcast Measurement Technical Guidelines
+
+- Apple Podcasts for Creators: Automatic downloads on Apple Podcasts
+
+- Apple Podcasts for Creators: Listener analytics
+
+- Spotify for Creators: Analytics glossary
+
+- Spotify for Creators: Plays analytics updates (11 June 2026)
+
+- Spotify for Creators: Spotify Partner Program
+
+---
+
+URL: https://thehonestpodcast.com/articles/how-platforms-count/
+
+# How platforms count your listeners
+
+What a download, a play, a stream and a view really measure, and why the numbers differ.
+
+All articles →
+
+## What applies now
+
+Open an entry to see it, with its date.
+
+Spotify plays and streams−
+A play counts from 30 seconds of listening. A stream counts from 60 seconds. They are different units, so never add them up. As of 11 June 2026. Source: Spotify for Creators.
+
+Downloads vs listeners+
+A download means a file left your host’s server. A listener is a person. Read the two numbers separately, and never call downloads listeners.
+
+Views vs plays+
+A YouTube view and a Spotify play are counted by different rules. Compare each platform only with itself, month to month.
+
+## Five ways to count. They don’t add up.
+
+Every platform counts something different. Adding them together gives you a big number that means nothing.
+
+### Download
+A file left your host’s server. Whether anyone pressed play stays unknown.
+
+### Play
+Spotify counts one from 30 seconds of listening. As of 11 June 2026.
+
+### Stream
+Spotify counts one from 60 seconds. A stream is also a play. Never add the two.
+
+### View
+YouTube’s own unit. Compare views only with earlier views.
+
+### Audience
+Distinct people who played an episode in the period you choose, each counted once. Spotify calls it Audience, Apple calls it Listeners. The closest any number gets to listeners.
+
+## Not sure what applies to your show?
+
+A Podcast Check tells you, with the three things to change first.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free guide · 24 pages · PDF
+
+## How podcast advertising works
+What a brand buys, how the ad is measured, and what a small show can sell.
+Get the free PDF
+
+## Read next
+
+- Downloads are not listeners
+
+- What Spotify counts and ranks
+
+- How YouTube treats a podcast
+
+## Sources
+
+- IAB Tech Lab: Podcast Measurement Technical Guidelines
+
+- Apple Podcasts for Creators: Automatic downloads on Apple Podcasts
+
+- Apple Podcasts for Creators: Listener analytics
+
+- Spotify for Creators: Analytics glossary
+
+- Spotify for Creators: Plays analytics updates (11 June 2026)
+
+- Spotify for Creators: Spotify Partner Program
+
+---
+
+URL: https://thehonestpodcast.com/articles/episode-titles/
+
+# Your episode title is the reason to click
+
+Why the title does more work than the cover. 7 December 2026.
+
+All articles →
+
+## Put a name and a claim in every title.
+
+Apple ranks search results in Apple Podcasts by metadata, popularity and listener behaviour, and the metadata it names are the show name, the channel name and the episode title. Ratings, reviews and shares do not enter search, Apple says. The cover is not on the list either. The title is what search reads, and what Apple and Spotify both show in the episode list.
+
+Spotify says the episode title does double duty: it has to tell search engines what the episode is about and make a listener click. YouTube’s podcast guide from October 2025 uses the same phrase. Dan Misener put it more bluntly on the Pacific Content blog in January 2020: “Treat your episode titles like headlines. That’s what they are.”
+
+In Spotify’s Fan Study for podcasters (2023, a survey of 1,400 Premium subscribers in four countries), 64% said a host or personality they already know influences whether they try a new show. No other factor scored higher. A title can only use that pull if the name is in it. The form that follows from these sources is practice, not a platform rule:
+
+- 1Guest name
+
+- 2Their role
+
+- 3One claim
+
+- 4No episode number
+
+From our own data: The Honest Podcast Report 2026
+, what goes wrong in 5,000 podcast feeds.
+
+## Four checks before you publish.
+
+Run every new title through them before it goes into your feed.
+
+### Would anyone search for it?
+Spotify advises writing the episode title as what a person would type into search. Nobody types “a chat about business”. People search for names and for specific topics.
+
+### Is the guest’s name in it?
+Podcast producer Mark Steadman advised in Podnews in July 2021 to put a guest’s name in the title, above all a name people search for. He also warned that not every app indexes episode titles.
+
+### Did you leave out the number?
+Apple’s RSS guide says the episode number, the season number and the show name do not belong in the title tag. Apple displays numbers from separate fields. On YouTube, brand and number after a vertical bar are fine.
+
+### Does the episode deliver it?
+Apple requires metadata to represent the content accurately and can remove what does not. YouTube bans maliciously misleading titles as clickbait and can suspend monetization. A title is a promise the episode has to keep.
+
+## Do your titles carry a name and a claim?
+
+The Podcast Check reads your episode titles the way a new listener meets them in the apps, searches for your guests by name, and shows each fix on your own titles.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Read the report
+
+## Read next
+
+- Podcast SEO without myths
+
+- The first minute
+
+- How Apple Podcasts charts work
+
+- Why your podcast isn’t growing
+
+## Sources
+
+- Apple Podcasts for Creators, Search on Apple Podcasts (search factors, ratings and reviews, emoji and repeated titles)
+
+- Apple, A Podcaster’s Guide to RSS (episode and season numbers and show name in the title)
+
+- Apple Podcasts for Creators, Content and Subscription Guidelines (point 1.1, accurate metadata)
+
+- Spotify for Creators, Words matter: How to get your podcast SEO right (title as a search query, double duty)
+
+- YouTube Blog, The definitive guide to creating engaging podcast content (8 October 2025)
+
+- Dan Misener, How long should my podcast episode titles be?, Pacific Content (23 January 2020)
+
+- Mark Steadman, How people find your podcast in apps: who indexes what?, Podnews (14 July 2021)
+
+- Spotify for Creators, Fan Study 2023: Podcasting trends to bring you closer to your fans (host or personality 64%, survey of 1,400 Premium subscribers)
+
+- YouTube Help, Spam, deceptive practices and scams policies (malicious clickbait)
+
+---
+
+URL: https://thehonestpodcast.com/articles/first-minute/
+
+# The first minute
+
+Where most new listeners decide to stay. 7 December 2026.
+
+All articles →
+
+## The start decides whether a listen counts.
+
+Since 11 June 2026, Spotify counts a Play only after at least 30 seconds of listening or watching. A stream for its Partner Program needs 60 seconds. A listener who leaves earlier never appears in your Spotify plays. The first half minute decides whether Spotify counts a play at all, and the first minute whether it counts a stream.
+
+The other platforms watch the start too. YouTube’s retention report has an Intro metric, the share of viewers still watching after 30 seconds. Apple’s analytics asks whether listeners skip the episode intro. Alison MacAdam, then a senior editorial specialist at NPR Training, wrote in July 2016 that if an episode “doesn’t promise something interesting at the beginning, fewer people will listen.”
+
+Spotify’s own previews show what a newcomer should not have to sit through. In Intro mode, Spotify takes the start of an episode and skips the intro jingle, the recap and the ad by machine. Whatever stands between the play button and your first real sentence eats into the 30 seconds that decide whether a play is counted. Four numbers show how your start performs:
+
+- 1Spotify Plays
+
+- 2Spotify streams
+
+- 3YouTube Intro
+
+- 4Apple intro skips
+
+From our own data: The Honest Podcast Report 2026
+, what goes wrong in 5,000 podcast feeds.
+
+## Four questions for your first minute.
+
+Play the first minute of your latest episode, then answer these.
+
+### Does it keep the promise?
+According to YouTube, a high Intro value can mean the first 30 seconds matched what the title and thumbnail made viewers expect. If the first minute is about something else, people leave before anything is counted.
+
+### Where does the curve drop?
+Spotify advises matching drops in the retention curve to the episode’s timestamps. A drop followed by a rise is a skipped block, such as a jingle or an ad. A drop with no return is an exit.
+
+### Is your trailer still current?
+For an episodic show with several trailers, Apple plays the oldest one by release date (as of 22 October 2026). A trailer from season one can greet newcomers for years, until you replace it.
+
+### Is the opening written?
+Time reported in July 2021 that Alex Cooper of Call Her Daddy prewrote her intros and outros when the show launched and re-recorded single words said in the wrong cadence. One creator’s method, not a rule.
+
+## What happens in your first 30 seconds?
+
+The Podcast Check listens to the start of your episodes the way a new listener hears it, checks which trailer the apps play, and tells you what to cut before the first real sentence.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Read the report
+
+## Read next
+
+- Your episode title is the reason to click
+
+- What Spotify counts and ranks
+
+- How YouTube treats a podcast
+
+- Why your podcast isn’t growing
+
+## Sources
+
+- Spotify Support, Analytics glossary (Play from 30 seconds, retention)
+
+- Spotify for Creators, Plays and analytics updates (11 June 2026)
+
+- Spotify Support, Spotify Partner Program (stream from 60 seconds)
+
+- YouTube Help, Audience retention (Intro metric)
+
+- Apple Podcasts for Creators, Analytics (skipping the episode intro)
+
+- Alison MacAdam, How audio stories begin, NPR Training (26 July 2016)
+
+- Spotify Support, Episode previews (Intro mode)
+
+- Spotify for Creators, Understanding your episode performance (drops in the curve, skipped ads)
+
+- Apple Podcasts for Creators, How to set the order of podcast episodes (which trailer Apple plays)
+
+- Eliana Dockterman, Call Her Daddy’s Alexandra Cooper Made Her Name Talking About Sex. With Her Massive Spotify Deal, She’s Pushing Beyond That, Time (21 July 2021)
+
+---
+
+URL: https://thehonestpodcast.com/articles/own-your-feed/
+
+# Who owns your feed owns your show
+
+Why you should control your RSS feed. 7 December 2026.
+
+All articles →
+
+## Whoever controls the feed controls the show.
+
+Apple Podcasts, Spotify and dozens of other apps take your show from one file, the RSS feed. Most of what they know about it comes from that file. The feed sits with your hosting provider, and the provider decides which fields you can change. Marco Arment, the developer of the Overcast app, wrote in May 2016 that each podcast “can be hosted anywhere and completely owned and controlled by its producer.”
+
+The feed also travels without you. Spotify warns that some apps scrape public feeds, so a show can turn up on services its creator never submitted it to. To claim a show on Spotify or connect it to YouTube, you get a code sent to the owner e-mail in the feed. If your host leaves that field empty, the code has nowhere to go.
+
+Control matters most when you leave. A new host means a new feed address. Apple asks for a permanent 301 redirect from the old address and an itunes:new-feed-url tag in the new feed, both kept for at least four weeks. Each episode must keep its GUID, the identifier that according to Apple never changes. A move without losing listeners needs four things:
+
+- 1Your own e-mail
+
+- 2Unchanged GUIDs
+
+- 3A 301 redirect
+
+- 4The new feed tag
+
+From our own data: The Honest Podcast Report 2026
+, what goes wrong in 5,000 podcast feeds.
+
+## Four questions to ask your host.
+
+Ask them before you upload the first episode, not on the day you want to leave.
+
+### Whose e-mail is in the feed?
+Spotify and YouTube send a verification code to the owner e-mail in the feed. Apple instead checks a token your host adds to the feed. Spotify’s own hosting leaves the field empty unless you switch on “Add email to RSS feed” (as of 22 October 2026).
+
+### Do GUIDs survive an import?
+Apple’s rule is that an episode’s GUID never changes. A changed GUID can show listeners a duplicate episode and distort analytics, Apple warns. A host that generates new GUIDs on import can duplicate every episode you have published.
+
+### Can I lock my feed?
+The Podcasting 2.0 tag podcast:locked, set to yes, tells other hosts to reject any import of your feed. Hosts that support the tag refuse the import, which guards against someone else moving your show. If your host does not offer it, that is a hosting limit.
+
+### What happens on YouTube?
+If YouTube takes your show from the RSS feed, disconnecting the feed stops new episodes from uploading, YouTube says. When you connect a feed, YouTube lets you upload only future episodes. After a move, choose that option, because the old episodes are already on your channel.
+
+## Do you know who controls your feed?
+
+The Podcast Check reads your RSS feed and separates what you can fix from limits set by your host: the owner e-mail, episode GUIDs, the lock tag and any redirect.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Read the report
+
+## Read next
+
+- Podcast SEO without myths
+
+- How platforms count your listeners
+
+- How YouTube treats a podcast
+
+- Why your podcast isn’t growing
+
+## Sources
+
+- Apple Podcasts for Creators, Podcast RSS feed requirements (enclosure, GUID)
+
+- Apple Podcasts for Creators, Change the RSS feed URL (301 redirect, itunes:new-feed-url, four weeks)
+
+- Apple Podcasts for Creators, Claim your show (token in the RSS feed)
+
+- Marco Arment, Apple’s actual role in podcasting: be careful what you wish for (7 May 2016)
+
+- Spotify Support, Distributing your show to other platforms (feed scraping)
+
+- Spotify Support, Adding your email address to your RSS feed
+
+- Spotify Support, Claiming your podcast on Spotify for Creators (verification code to the e-mail in the feed)
+
+- Podcasting 2.0, Podcast Namespace, locked tag
+
+- YouTube Help, Publish or disconnect episodes from an RSS feed on YouTube (verification code, only future episodes, disconnecting)
+
+---
+
+URL: https://thehonestpodcast.com/articles/podcast-seo/
+
+# Podcast SEO without myths
+
+What Apple, Spotify, YouTube and Google actually read when they rank a podcast, and which popular SEO tips have nothing behind them. 7 December 2026. Updated 12 December 2026.
+
+All articles →
+
+## What does podcast search actually read?
+
+Podcast search reads the text you wrote. Apple ranks results in Apple Podcasts by metadata, popularity and listener behaviour, and the metadata it names are the show name, the channel name and the episode title. Spotify says new listeners most often search for a topic or a host’s name, so both belong at the start of your description. Spotify counts on about 250 characters being visible before a listener taps to expand; in our check of its web player in December 2026, only the first 100 or so showed on every screen size.
+
+Some popular advice has nothing behind it. YouTube says tags play a minimal role in a video’s discovery. Apple says ratings, reviews and shares do not enter search. Spotify asks for the topic to be “clearly stated” in full sentences, “not stuffed in”. Stuffing in extra keywords also breaks Apple’s rules: point 1.5 of its guidelines bans attempts to influence search with inaccurate or inappropriate terms, and Apple can remove the content or suspend the account.
+
+Transcripts now count inside the apps too. Apple generates a transcript of each new episode automatically, in eleven languages, and since 14 September 2026 its Search in Show finds episodes by guest name, episode title, keyword or words from the transcript. Outside the apps, Google indexes the text and HTML of web pages, and its guide says AI Overviews draw on the same index. In Google’s words, “optimizing for generative AI search is optimizing for the search experience.” Apps and search engines read the same four things:
+
+- 1Titles
+
+- 2Descriptions
+
+- 3Transcripts
+
+- 4Episode pages
+
+From our own data: The Honest Podcast Report 2026
+, what goes wrong in 5,000 podcast feeds.
+
+## Which podcast SEO tips hold up?
+
+Four that circulate in podcast advice, checked against what the platforms say and what 5,000 feeds show.
+
+### Do tags help on YouTube?
+Barely. YouTube’s help page says tags play a minimal role in discovery. Spend the effort on the title, up to 100 characters, and the description, up to 5,000 (as of 22 October 2026).
+
+### Should a keyword repeat five times?
+Neither Apple nor Spotify gives a count. Spotify wants the topic stated clearly, not stuffed in, and Apple bans terms meant to steer search. Name the topic and the host once, early, in a full sentence a listener would read.
+
+### Which category counts?
+The first one. Apple allows two and asks you to fill both, but in our check of 944 shows in the top 50 of 19 US category charts on 7 December 2026, the charts followed the first category in the feed: of 458 shows with a different second category, one made that category’s top 50. Spotify’s category charts use the first one too. Give that first category a subcategory: on Apple it puts the show in the subcategory’s own chart, far less crowded (of the top 100 in Entrepreneurship, only 20 were also in the top 100 of Business on 11 December 2026). Of 4,941 random active feeds we read, 63% of those whose first category has subcategories filled one in.
+
+### Do I need my own website?
+You need pages search can index. A catalogue profile can do the job if each episode has its own address with text, no noindex tag blocking search, and the text in the HTML itself. Google says not all bots can run JavaScript.
+
+## What do apps and search engines read about you?
+
+The Podcast Check reads your feed, titles, categories and public pages the way apps and search engines do, runs search tests, and shows which of your pages search cannot see. The Honest Podcast Guide covers the same ground in its chapters on titles and descriptions, show details and AI search.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Read the report
+
+## Read next
+
+- Your episode title is the reason to click
+
+- How Apple Podcasts charts work
+
+- Who owns your feed owns your show
+
+- Why your podcast isn’t growing
+
+## Sources
+
+- Apple Podcasts for Creators, Search on Apple Podcasts (metadata, popularity, behaviour; ratings and reviews)
+
+- Spotify for Creators, Words matter: How to get your podcast SEO right (topic and host name, 250 characters, “not stuffed in”, 7 December 2022)
+
+- YouTube Help, Add a video title and description (100 and 5,000 characters, tags)
+
+- Apple Podcasts for Creators, Content and Subscription Guidelines (point 1.5)
+
+- Apple Podcasts for Creators, Ratings and reviews (no influence on Charts or Search)
+
+- Apple Podcasts for Creators, Transcripts on Apple Podcasts (automatic transcripts, languages)
+
+- Apple Podcasts for Creators, New Apple Podcasts features in iOS 27, tvOS 27 and macOS 27 (Search in Show, 14 September 2026)
+
+- Apple Podcasts for Creators, Apple Podcasts categories (primary and secondary category, charts)
+
+- Spotify Support, Podcast charts on Spotify (first category in the RSS feed)
+
+- The Honest Podcast Guide, own measurements: 5,000 active English-language feeds from the Podcast Index dump of 5 December 2026, read 11 December 2026; 944 shows from 19 Apple category charts in the US, 7 December 2026; Spotify web player, December 2026
+
+- Google Search Central, In-Depth Guide to How Google Search Works
+
+- Google Search Central, Optimizing your website for generative AI features on Google Search
+
+- Google Search Central, Robots meta tag (noindex)
+
+- Google Search Central, Understand the JavaScript SEO basics (not all bots can run JavaScript)
+
+---
+
+URL: https://thehonestpodcast.com/articles/apple-podcasts-charts/
+
+# How Apple Podcasts charts work
+
+What Apple counts for Top Shows and Trending Episodes, why reviews do not move you, and which of your categories puts you in a chart. 10 December 2026.
+
+All articles →
+
+## What decides a place in Apple Podcasts charts?
+
+Apple named three signals for its charts: listening, follows and completion rate. Automatic downloads did not count, positions could not be bought or sold, and Apple said its charts are not a list of the largest podcasts by audience. Trending Episodes reflects daily listening, so positions there change fast.
+
+Ratings and reviews are not among the signals. Apple’s Ratings and Reviews page says they influence neither Charts nor Search. They still make the first impression on your show page, where a review is visible only in the country of the person who wrote it.
+
+Charts are tied to categories, and in practice to the first one. Apple lets you choose two and says a show can appear in the chart of each. In our check of 944 shows in the top 50 of 19 US category charts on 7 December 2026, only one of 458 shows with a different second category appeared in that category’s top 50, and Apple’s catalogue lists it there as primary. Apple’s charts run in more than 170 countries and list a show only where it is available. Four things decide where you can chart:
+
+- 1Listening
+
+- 2Follows
+
+- 3Completion
+
+- 4First category
+
+From our own data: The Honest Podcast Report 2026
+, what goes wrong in 5,000 podcast feeds.
+
+## Which chart tips hold up?
+
+Four that circulate in podcast advice, checked against what Apple said.
+
+### Is there a 72-hour window?
+Apple did not name one. Its charts page named listening, follows and completion rate, and said Trending Episodes reflects daily listening. A launch push helps only through those signals, and only in countries where the show is available.
+
+### Should I ask for reviews?
+For people, not for charts. Apple says ratings and reviews influence neither Charts nor Search. On your show page they are the first impression, so a recent review from your main market does more than an old one from elsewhere.
+
+### Does a niche category help?
+Only the first category places you in a chart, so pick it for the audience you want to compete for. A category with fewer shows has fewer rivals for the same places, but the fit must be real: Apple requires metadata to represent the content accurately.
+
+### Do automatic downloads count?
+No. Apple said automatic downloads did not count toward charts, and it describes them as no measure of engagement. A chart place comes from people who press play and stay.
+
+## Which chart does your show compete in?
+
+The Podcast Check reads your feed’s categories, checks where your show is available, and tells you which chart you compete in. The chapters on show details and measurement in The Honest Podcast Guide explain the rules.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Read the report
+
+## Read next
+
+- What Spotify counts and ranks
+
+- Podcast SEO without myths
+
+- Downloads are not listeners
+
+## Sources
+
+- Apple Podcasts for Creators, Apple Podcasts Charts (signals, automatic downloads, 170+ countries; Apple removed the page by December 2026, archived copy of 17 October 2026)
+
+- Apple Podcasts for Creators, Ratings and reviews (no influence on Charts or Search, visibility by country)
+
+- Apple Podcasts for Creators, Apple Podcasts categories (two categories, charts)
+
+- Apple Podcasts for Creators, Content and Subscription Guidelines (point 1.1, accurate metadata)
+
+- Apple Podcasts for Creators, Automatic Downloads on Apple Podcasts (not a measure of engagement)
+
+- The Honest Podcast Guide, own measurements (944 shows from 19 Apple category charts in the US, 7 December 2026)
+
+---
+
+URL: https://thehonestpodcast.com/articles/what-spotify-counts/
+
+# What Spotify counts and ranks
+
+Plays from 30 seconds, streams from 60, charts by weekly unique audience: how Spotify measures a podcast and what feeds its recommendations. 10 December 2026.
+
+All articles →
+
+## What does Spotify measure?
+
+Spotify does not count downloads. Since 11 June 2026 it counts a Play after 30 seconds of listening or watching. A stream, the unit for its Partner Program, needs 60 seconds. Consumption time adds up the minutes. The three numbers answer different questions and do not add up.
+
+Its charts count people. Top Podcasts ranks 200 shows in each country by weekly unique audience, Trending Podcasts ranks 200 by a combination of growth factors, and category charts of 50 shows run only in select countries, using the first category in your feed. Charts update daily and count listening on Spotify only.
+
+Recommendations work from what you give them. Spotify says its systems consider genre, release date and podcast category, along with signals about whether content may be AI-generated. Your analytics split impressions into Home, Library and Search, and completion rate is the share of listeners who reach 95% of an episode. Four numbers show how Spotify sees your show:
+
+- 1Plays
+
+- 2Streams
+
+- 3Impressions
+
+- 4Completion rate
+
+Free PDF: How podcast advertising works
+, with a chapter on which number to report.
+
+## What do Spotify’s numbers mean?
+
+Four questions podcasters ask about their Spotify dashboard.
+
+### Is a play counted at 60 seconds?
+Not any more. Since 11 June 2026 a Play needs 30 seconds. Sixty seconds is the threshold for a stream, the unit Spotify pays on. Advice written before June 2026 mixes the two.
+
+### Who sees my play count?
+The public sees only milestones from 50,000 plays next to an episode. You see exact numbers in Spotify for Creators. Plays update every 15 minutes and impressions every 48 hours, so release-day figures are incomplete.
+
+### Do followers decide the chart?
+No. Top Podcasts ranks shows by weekly unique audience, not by followers. In Spotify for Creators, Followers shows new follows in the selected period, not your total.
+
+### Do more categories help?
+Not for charts. Spotify’s category charts use the first category in your feed. Spotify takes categories partly from the feed, its editors may add more, and chart categories differ from those elsewhere in the app.
+
+## Which Spotify number do you report?
+
+The Podcast Check reads your feed and your Spotify profile, checks your first category and the start of your episodes, and tells you which figures to report. The Honest Podcast Guide has a chapter on Spotify’s three units.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free guide · 24 pages · PDF
+
+## How podcast advertising works
+What a brand buys, how the ad is measured, and what a small show can sell.
+Get the free PDF
+
+## Read next
+
+- How Apple Podcasts charts work
+
+- How platforms count your listeners
+
+- The first minute
+
+## Sources
+
+- Spotify for Creators, Plays and analytics updates (Play from 30 seconds, 11 June 2026)
+
+- Spotify Support, Analytics glossary (Play, consumption time, followers, update intervals)
+
+- Spotify Support, Spotify Partner Program (stream from 60 seconds)
+
+- Spotify for Creators, Introducing plays on Spotify (milestones from 50K)
+
+- Spotify Support, Podcast charts on Spotify (weekly unique audience, first category, daily updates)
+
+- Spotify, Understanding recommendations (genre, release date, category, AI signals)
+
+- Spotify Support, Understanding Discovery analytics (impressions, sources, completion)
+
+---
+
+URL: https://thehonestpodcast.com/articles/podcast-on-youtube/
+
+# How YouTube treats a podcast
+
+On YouTube a show is a playlist and an episode is a video. What YouTube measures, what thumbnails and chapters do, and which views to report. 10 December 2026.
+
+All articles →
+
+## How does YouTube treat a podcast?
+
+On YouTube a podcast is not a special format. A show is a playlist you mark as a podcast, which can earn a Podcast badge and a place in YouTube Music; without that setting, episodes are just videos on your channel. YouTube measures them like any video, by how long people watch.
+
+The thumbnail and the title decide the click. YouTube says the thumbnail is often the most important factor, and its podcast guide from October 2025 recommends a prominent face, high contrast and three to five words of text. You can test up to three titles or thumbnails; the variant with the highest share of watch time wins. Tags play a minimal role, YouTube says.
+
+For episodes over 20 minutes, the same guide calls chapters indispensable: timestamps in the description create clickable chapters, and their names are indexed by YouTube and Google Search. Since 24 August 2026 the public view count starts with playback, so compare Engaged views in Analytics instead. Four settings carry a podcast on YouTube:
+
+- 1Podcast playlist
+
+- 2Thumbnail
+
+- 3Chapters
+
+- 4Engaged views
+
+From our own data: The Honest Podcast Report 2026
+, what goes wrong in 5,000 podcast feeds.
+
+## What do podcasters ask about YouTube?
+
+Four questions to answer before you upload the next episode.
+
+### Do I need to film it?
+Not to start. YouTube’s guide describes three levels: a static image, simple video such as one camera shot, and full production. In Triton Digital’s 2025 US report, 80% of podcast consumers both listen and watch, 13% only listen and 7% only watch.
+
+### Should I connect my RSS feed?
+It is the quick route in selected countries: YouTube turns each episode into a video with your cover art and uploads new ones itself. Those videos have no thumbnail of their own and their audio cannot be replaced, so filmed episodes are uploaded the usual way.
+
+### Do Shorts go to YouTube Music?
+No. Shorts made for a podcast do not appear in YouTube Music, so mark only playlists of full episodes as a podcast. Shorts can run up to three minutes and work as a separate format for your strongest moments.
+
+### Which views should I report?
+Engaged views from Analytics. Since 24 August 2026 YouTube counts a public view as soon as a long video starts playing; Shorts have counted that way since 31 March 2025. Public numbers before and after that date are not comparable.
+
+## How does your show look on YouTube?
+
+The Podcast Check looks at your channel the way a new viewer meets it: the podcast playlist, thumbnails, titles against your feed, and chapters. The Honest Podcast Guide has chapters on YouTube, video and clips.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Read the report
+
+## Read next
+
+- What Spotify counts and ranks
+
+- Your episode title is the reason to click
+
+- Who owns your feed owns your show
+
+## Sources
+
+- YouTube Help, Create a podcast in YouTube Studio (playlist as a podcast, YouTube Music, Shorts)
+
+- YouTube Help, Deliver podcasts using an RSS feed
+
+- YouTube Blog, The definitive guide to creating engaging podcast content (8 October 2025)
+
+- YouTube Help, A/B test titles & thumbnails
+
+- YouTube Help, Add a video title and description (tags)
+
+- TechCrunch, YouTube will now count a view as soon as a video starts playing (17 August 2026)
+
+- YouTube Help, Get started creating YouTube Shorts (views from playback since 31 March 2025, up to 3 minutes)
+
+- Triton Digital, 2025 U.S. Podcast Report (19 February 2026)
+
+---
+
+URL: https://thehonestpodcast.com/articles/why-your-podcast-is-not-growing/
+
+# Why your podcast isn’t growing
+
+Four places where a new listener meets your show, and how often each goes wrong in 5,000 podcast feeds. 12 December 2026.
+
+All articles →
+
+## Why isn’t your podcast growing?
+
+Look first at the four places where a new listener meets your show: the description, the episode titles, the dates of your episodes and the sound of the first one they play. In December 2026 we read the RSS feeds of 5,000 random active English-language podcasts. Of the 4,941 we could read, 74% had something in the text or in a setting that the podcaster can fix on any hosting provider. Among the most popular shows it was still two in three.
+
+A stranger usually arrives through search. Spotify says new audiences most often find shows by searching a topic or a host’s name, that both need to appear in your description, and that the first 250 characters are what the app shows before a listener taps to expand. In our sample, 13% of shows had a description shorter than 100 characters. Apple names three fields its search reads: the show name, the channel name and the episode title. Its RSS guide says the episode number does not belong in the title, and 17% of shows start most of their recent titles with one.
+
+Then come the dates and the sound. In 9% of feeds the latest gap between episodes was longer than three weeks and more than three times the show’s usual interval. Apple recommends a loudness of about −16 dB LKFS, give or take 1 dB, with a true peak no higher than −1 dB FS. We measured the latest episode of 200 shows: 44 were within that range, 126 were quieter than −17 LUFS, and 48 peaked above 0 dBTP. All of it is text or a setting, and none of it needs new equipment. Four things to check first:
+
+- 1Show description
+
+- 2Episode titles
+
+- 3Release rhythm
+
+- 4Loudness
+
+From our own data: The Honest Podcast Report 2026
+, what goes wrong in 5,000 podcast feeds.
+
+## What do podcasters try first?
+
+Four common moves, set against what the platforms say and what the feeds show.
+
+### Should I ask for more reviews?
+Not for search or charts. Apple says ratings, reviews and shares are not factored into search results, and its Ratings and reviews page says they influence neither Charts nor Search. They still make the first impression on your show page.
+
+### Should I publish more often?
+The feeds cannot answer that. The median show in our sample published every 7 days, and 61% published weekly or more often. What a feed does show is a break in the rhythm, and 9% of shows had one. Choose an interval you can keep.
+
+### Do I need to be on YouTube?
+Of 399 random active shows we searched for on 11 December 2026, 42% had one of their two latest episodes on YouTube. The most popular shows were there no more often: 37% against 44%. Of the episodes on YouTube, 9% linked to the show in a podcast app. If you are there, add that link.
+
+### Is something blocking me on Spotify?
+Possibly the owner email. To claim a show, Spotify sends a verification code to the email address in your RSS feed. In 35% of the feeds we read, that field was missing or empty, often as a default of the hosting provider. Open your feed and search for itunes:email.
+
+## What does a new listener meet in your show?
+
+The Podcast Check reads your feed, titles and description, measures the loudness of your episodes and searches for your show the way a new listener would. Then it tells you the three things to fix first. The Honest Podcast Guide takes you through the same checks yourself.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Read the report
+
+## Read next
+
+- Podcast SEO without myths
+
+- Your episode title is the reason to click
+
+- The first minute
+
+## Sources
+
+- The Honest Podcast, What 5,000 podcast feeds show (4,941 feeds read on 11 December 2026; loudness of 200 episodes)
+
+- The Honest Podcast Report 2026 (most popular shows, release interval, 399 shows on YouTube)
+
+- Spotify for Creators, Words matter: How to get your podcast SEO right (topic or host’s name, first 250 characters)
+
+- Apple Podcasts for Creators, Search on Apple Podcasts (show name, channel name, episode title; ratings, reviews and shares)
+
+- Apple, A Podcaster’s Guide to RSS (no episode or season number in the episode title)
+
+- Apple Podcasts for Creators, Audio requirements (−16 dB LKFS ±1 dB, true peak −1 dB FS)
+
+- Apple Podcasts for Creators, Ratings and reviews (no influence on Charts or Search)
+
+- Spotify Support, Claiming your podcast on Spotify for Creators (verification code to the email in the feed)
+
+---
+
+URL: https://thehonestpodcast.com/our-story/
+
+# Our story
+
+## Let the fine print be our job.
+
+The Honest Podcast started with one frustration. Creators kept asking the same questions, and the answers online contradicted each other.
+
+So you can get back to making your show.
+
+### Tereza
+
+Author of The Honest Podcast Guide
+
+Tereza has spent eight years inside podcasts: producing shows, reading their statistics and fixing what kept them small. She kept seeing the same pattern. Good shows with a weak title, a cover that turned into a grey square on a phone, and a feed nobody had opened since launch day.
+
+The book and the Podcast Check both grew out of that work.
+
+Tereza
+
+### How we work
+
+Measured, then read by a person
+
+Every Podcast Check starts with measurement: your RSS feed, the loudness of your episodes, and where your show appears in search.
+
+Then a person reads every finding before it reaches you. AI helps us measure. It never sends a result on its own.
+
+More tactics don’t grow a show.
+
+Advice written for other platforms and other shows pulls yours in five directions at once. So we look at your show first. Every finding we give you comes ranked by impact, with the three things to do first.
+
+## Our values
+
+Measured first
+
+Measured first
+
+What changed
+
+What changed
+
+A human checks
+
+A human checks
+
+We read 5,000 RSS feeds, measured the loudness of 200 episodes and compared 944 shows in Apple’s charts before we wrote anything down. The numbers and the method are on this site.
+Platforms change their rules without warning. The Status newsletter tells you which rule moved and in which month.
+AI helps us measure loudness and run searches. A person reviews every finding, separates your mistakes from your host’s limits, and writes down what we couldn’t assess.
+
+## Write to us
+
+A question about your show or about the Check? Send us a message or write to tereza@thehonestpodcast.com
+. We reply within one working day.
+
+Podcast Check · €149We go through your show and tell you what to fix first.
+
+The book · €12Run the Check on your show yourself.
+
+## Straight from the guide.
+
+All articles
+
+---
+
+URL: https://thehonestpodcast.com/free/
+
+# Free downloads for podcasters
+
+Our 2026 report, a guide to podcast advertising and a pitch deck template. PDFs you can open right away.
+
+## Take what you need
+Enter your email once on this page and all three PDFs open.
+Free report · 20 slides · PDF
+
+### The Honest Podcast Report 2026
+
+What goes wrong in 5,000 podcast feeds, who can fix it, and which hosting providers support what.
+Get the PDF
+Free guide · 24 pages · PDF
+
+### How podcast advertising works
+
+What a brand buys, how the ad is measured, and what a small show can sell.
+Get the PDF
+Free deck · 40 slides · PDF
+
+### Pitch your podcast to brands
+
+What marketers look for in a show, and a ten-slide template you fill in.
+Get the PDF
+
+### No email needed
+
+- The Honest Podcast Guide, the first 19 pagesPDF
+
+- The Honest Podcast Report 2026, the results to read onlinePage
+
+- 13 hosting providers compared, the data tableCSV
+
+- 74% of active podcasts have something in their feed they can fix
+
+- Only 9% of episodes on YouTube link to the audio
+
+- What your hosting provider decides, provider by provider
+
+- Two short lists: what to fix yourself, what to ask your host
+
+Free report · 20 slides · PDF
+
+## The Honest Podcast Report 2026
+
+What we found in 5,000 podcast feeds and in a YouTube search for 399 shows: what goes wrong, who can fix it, and how little a bigger audience protects you.
+Read the results online first
+
+Get the PDF
+
+- Six ad formats, and what each one gives the brand and you
+
+- Downloads, plays and listeners: which number to report
+
+- How to say it is an ad, by the rules
+
+- A checklist before you say yes to a sponsor
+
+Free guide · 24 pages · PDF
+
+## How podcast advertising works
+
+What a brand actually buys, how the ad is measured, and what a small show can sell. Eight short chapters.
+
+Get the PDF
+
+- Why fit sells better than size
+
+- Four numbers marketers ask for, and how to label them
+
+- A first email that gets read
+
+- Ten template slides, ready to fill in
+
+Free deck · 40 slides · PDF
+
+## Pitch your podcast to brands
+
+How to show a marketer your show without inflating anything. What they look for, how to present your numbers honestly, and a ten-slide template you fill in.
+
+Get the PDF
+
+## Not sure which of your numbers to trust?
+
+A Podcast Check needs no logins. If you send us your stats, the Check report also tells you which figures to report and which to drop.
+
+Order a Podcast Check
+
+€149 for your whole podcast · pay after we confirm · report within 5 working days of payment
+
