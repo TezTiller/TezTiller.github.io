@@ -21,7 +21,7 @@ Key facts from our own research (December 2026): 74% of 4,941 active English-lan
 - [How Apple Podcasts charts work](https://thehonestpodcast.com/articles/apple-podcasts-charts/): What Apple counts for Top Shows and Trending Episodes, why reviews do not move you, and which of your categories puts you in a chart.
 - [What Spotify counts and ranks](https://thehonestpodcast.com/articles/what-spotify-counts/): Plays from 30 seconds, streams from 60, charts by weekly unique audience: how Spotify measures a podcast and what feeds its recommendations.
 - [How YouTube treats a podcast](https://thehonestpodcast.com/articles/podcast-on-youtube/): On YouTube a show is a playlist and an episode is a video. What YouTube measures, what thumbnails and chapters do, and which views to report.
-- [Why your podcast isn’t growing](https://thehonestpodcast.com/articles/why-your-podcast-is-not-growing/): Why isn’t your podcast growing? In 5,000 podcast feeds, 74% had something to fix in what a new listener meets first: description, titles, rhythm and sound.
+- [Why your podcast isn’t growing](https://thehonestpodcast.com/articles/why-your-podcast-is-not-growing/): Why isn’t your podcast growing? A new listener meets your show in four places: description, titles, release dates and sound. In 5,000 feeds, 74% had a flaw.
 - [Downloads are not listeners](https://thehonestpodcast.com/articles/downloads-are-not-listeners/): A podcast download is a file leaving a server, not a person listening. What downloads, plays, audience and listening time each tell you.
 - [How platforms count your listeners](https://thehonestpodcast.com/articles/how-platforms-count/): Downloads, plays, streams and views: what each really measures and where the rule comes from.
 
