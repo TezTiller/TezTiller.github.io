@@ -9,7 +9,7 @@ Key facts from our own research (December 2026): 74% of 4,941 active English-lan
 - [What 5,000 podcast feeds show](https://thehonestpodcast.com/research/5000-podcast-feeds/): We read the RSS feeds of 5,000 random active English-language podcasts and measured the loudness of 200 episodes. 74% of feeds had something the podcaster can fix on any host, 46% a hard error; 44 of 200 episodes met Apple’s loudness target.
 
 ## Products
-- [Podcast Check](https://thehonestpodcast.com/check/): a person reviews your whole show (feed, metadata, sound, platforms) against platform documentation; €149, report within five working days.
+- [Podcast Check](https://thehonestpodcast.com/check/): a podcast audit done by a person, who reviews your whole show (feed, metadata, sound, platforms) against platform documentation; €149, report within five working days.
 - [The Honest Podcast Guide](https://thehonestpodcast.com/book/): the book, 185 pages, EPUB and PDF, €12 direct, with updates by email. A free sample PDF of the opening pages is on the page.
 - [Free guides](https://thehonestpodcast.com/free/): how podcast advertising works; how to pitch your podcast to brands; The Honest Podcast Report 2026.
 
