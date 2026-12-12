@@ -1,6 +1,6 @@
 /* The Honest Podcast: Google Analytics 4, loaded only after the visitor agrees.
    10 Dec 2026. Basic consent mode: nothing goes to Google before "Accept".
-   Events: begin_checkout (book), order_check_click, generate_lead (forms). */
+   Events: begin_checkout (book or Check), order_check_click, generate_lead (forms). */
 (function () {
   var GA_ID = document.documentElement.getAttribute('data-ga') || '';
   var KEY = 'thp-consent';
@@ -90,7 +90,11 @@
       var href = a.getAttribute('href') || '';
       if (href.indexOf('#cookie-settings') !== -1) { e.preventDefault(); banner(); return; }
       if (href.indexOf('buy.stripe.com') !== -1) {
-        track('begin_checkout', { currency: 'EUR', value: 12, items: [{ item_id: 'book', item_name: 'The Honest Podcast Guide', price: 12 }] });
+        // two payment links: the Check (149) and the book (12)
+        var isCheck = href.indexOf('5kQfZj78sgZIeMccPAfbq01') !== -1;
+        track('begin_checkout', isCheck
+          ? { currency: 'EUR', value: 149, items: [{ item_id: 'check', item_name: 'Podcast Check', price: 149 }] }
+          : { currency: 'EUR', value: 12, items: [{ item_id: 'book', item_name: 'The Honest Podcast Guide', price: 12 }] });
       } else if (a.hasAttribute('download') || /\.(pdf|csv)$/.test(href)) {
         // the folder of the PDFs is not public: send the file name only
         track('file_download', { file_name: href.split('/').pop() });
